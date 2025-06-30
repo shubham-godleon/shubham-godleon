@@ -3,13 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shubham-godleon&label=Profile%20views&color=0e75b6&style=flat" alt="shubham-godleon" /> </p>
 
-- 🌱 I’m currently learning **SpringBoot**
-
 - 👨‍💻 All of my projects are available at [https://github.com/shubham-godleon](https://github.com/shubham-godleon)
 
-- 💬 Ask me about **Web Development, DS ALGO , OOPS , OS ,DBMS**
+- 💬 Ask me about **System Design, Data Structures and Algorithms, LLD, HLD, Multithreading, OOPS, OS, DBMS**
 
-- 📫 How to reach me **shubhamhppaviliong6@gmail.com**
+- 📫 How to reach me **shubhamkumar190699@gmail.com**
 
 - 📄 Know about my experiences [https://shubham-godleon-portfolio.netlify.app/](https://shubham-godleon-portfolio.netlify.app/)
 
