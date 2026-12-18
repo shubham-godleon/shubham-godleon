@@ -27,8 +27,3 @@ Earlier: [GharLog](https://github.com/shubham-godleon/GharLog) · [claude-safe-c
 - **Mobile:** React Native · Expo
 
 I also enjoy system design and competitive programming in C++ ([LeetCode](https://leetcode.com/shubhamgodleon) · [Codeforces](https://codeforces.com/profile/godleon)).
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shubham-godleon&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham-godleon&hide_border=true&layout=compact" alt="Top languages" />
-</p>
