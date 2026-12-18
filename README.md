@@ -1,33 +1,34 @@
-<h1 align="center">Hi 👋, I'm Shubham Kumar</h1>
+## Hi, I'm Shubham 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shubham-godleon&label=Profile%20views&color=0e75b6&style=flat" alt="shubham-godleon" /> </p>
+Senior Software Engineer at **Jisr**, building backend systems that stay fast when the load isn't kind. 4+ years on workflow engines, billing platforms and event-driven data pipelines at Jisr and BNY. These days I'm also building with LLMs: RAG, tool-calling agents and evals that keep them honest.
 
-I am a senior software engineer (Backend) at JISR - a Dubai-based startup. My tech stack includes Ruby on Rails, but I dabble in multiple languages. Previously, I have worked with BNY and Standard Chartered as a software engineer.
+After hours I run **GODLEON LABS**, where I ship apps people actually use.
 
--  Ask me about **System Design, Data Structures and Algorithms, LLD, HLD, Multithreading, OOPS, OS, DBMS**
+[![Portfolio](https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=googlechrome&logoColor=white)](https://shubham-godleon-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-kumar-83b39a168/)
+[![Blog](https://img.shields.io/badge/Blog-2962FF?style=flat&logo=hashnode&logoColor=white)](https://godleon.hashnode.dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shubhamkumar190699@gmail.com)
 
--  I love solving LeetCode and Codeforces problems in C++ in my free time.
-  
--  Currently learning app development and building ideas out of my mind. Know about my experiences [My Portfolio](https://shubham-godleon-portfolio.netlify.app/)
+### What I'm building
 
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[HR Assistant](https://github.com/shubham-godleon/hr-assistant)** | HR chatbot that answers from policy docs (RAG over pgvector, with citations) and live employee data (tool calls into Postgres). No LLM framework. Identity comes from the session, so prompt injection can't read anyone else's data, and a 23-case eval suite passes 69/69. | Python · Gemini · pgvector · Postgres |
+| **[Saathi](https://github.com/shubham-godleon/saathi)** | Free, offline AAC app for autistic and non-verbal people. Tap a card to speak it, in 10 Indian languages. | React Native · Expo · TypeScript |
+| **[Gym Connect](https://github.com/shubham-godleon/gym-connect)** | Social lifting app: log PRs per machine, follow friends, compete on live leaderboards. | React Native · Spring Boot · Supabase · Firebase |
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/godleon_dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shubham-kumar-83b39a168) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubhamkumar190699@gmail.com) 
+Earlier: [GharLog](https://github.com/shubham-godleon/GharLog) · [claude-safe-commits](https://github.com/shubham-godleon/claude-safe-commits) · [Cash Flow](https://github.com/shubham-godleon/Cash_Flow) · [more on my portfolio →](https://shubham-godleon-portfolio.netlify.app/)
 
+### What I work with
 
-# 👨‍💻 Coding Profiles: </h3>
-<p align="left">
-<a href="https://www.codechef.com/users/shubhamgodleon" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="shubhamgodleon" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/shubhamhppavili1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="shubhamhppavili1" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/godleon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="godleon" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shubhamgodleon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shubhamgodleon" height="30" width="40" /></a>
+- **Backend:** Java · Spring Boot · Ruby on Rails · Kafka · AWS SQS
+- **Data:** PostgreSQL · pgvector · Redis · Supabase
+- **AI:** RAG · tool calling · agent loops · evals
+- **Mobile:** React Native · Expo
+
+I also enjoy system design and competitive programming in C++ ([LeetCode](https://leetcode.com/shubhamgodleon) · [Codeforces](https://codeforces.com/profile/godleon)).
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shubham-godleon&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham-godleon&hide_border=true&layout=compact" alt="Top languages" />
 </p>
-
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=Apache%20Flink&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=shubham-godleon&theme=holi&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=shubham-godleon&theme=holi&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham-godleon&theme=holi&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
